@@ -80,6 +80,9 @@
                 <td class="section">
                   <h2>News</h2>
                   <ul class="news">
+                    <li><span class="date">2026</span> New preprint <em>Can Video Generators Simulate Strategic
+                        Behavior?</em> is out on <a href="https://arxiv.org/abs/2612.27842" target="_blank"
+                        rel="noopener">arXiv</a>.</li>
                     <li><span class="date">2026</span> <em>SVI-Bench</em> is accepted to <b>ECCV 2026</b>.</li>
                     <li><span class="date">2026</span> <em>Progressive Text-to-3D Generation</em> is accepted to
                       <b>ACM TOMM</b>.</li>
@@ -111,6 +114,38 @@
 
               <tr>
                 <td class="thumb">
+                  <img src="images/strategic.webp" width="400" height="197"
+                    alt="A real continuation of a scene next to a generated continuation of the same scene, each with its estimated value">
+                </td>
+                <td class="paper">
+                  <a href="https://arxiv.org/abs/2612.27842">
+                    <span class="papertitle">Can Video Generators Simulate Strategic Behavior?</span>
+                  </a>
+                  <br>
+                  <b>Han Yi*</b>, Yulu Pan*, Gedas Bertasius
+                  <br>
+                  <span class="note">*Equal contribution</span>
+                  <br>
+                  <em>arXiv</em>, 2026
+                  <br>
+                  <a href="https://mvp-group.github.io/strategic-video-simulation/" target="_blank"
+                    rel="noopener">Project Page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2612.27842" target="_blank" rel="noopener">Paper</a>
+                  /
+                  <a href="https://huggingface.co/datasets/MVP-Group/Strategic_Behavior_Simulation" target="_blank"
+                    rel="noopener">Data</a>
+                  <p>We study whether pretrained video generators can serve as zero-shot simulators of strategic
+                    behavior. We examine whether the generated continuations are realistic, strategically valuable,
+                    and diverse in a study that covers nine video generators, 200 scenes, over 6,000 generated
+                    continuations, and about 12,000 expert annotations. These results show that pretrained video
+                    generators, combined with plausibility screening and value-based selection, can serve as
+                    zero-shot simulators of strategic behavior, although realism remains their main limitation.</p>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="thumb">
                   <video src="images/svibench.mp4" poster="images/svibench_poster.webp" width="400" height="226"
                     autoplay loop muted playsinline aria-label="SVI-Bench teaser animation"></video>
                 </td>
@@ -137,8 +172,8 @@
                   /
                   <a href="https://huggingface.co/datasets/mvp-group/svi-bench" target="_blank" rel="noopener">Data</a>
                   <p>SVI-Bench is a unified benchmark for evaluating the full cognitive stack of video intelligence —
-                    perception, reasoning, simulation, and agency. Built on 35,000 hours of broadcast basketball,
-                    soccer, and hockey footage, it shows that while models handle perception well, reasoning,
+                    perception, reasoning, simulation, and agency. Built on 35,000 hours of real-world broadcast
+                    footage, it shows that while models handle perception well, reasoning,
                     simulation, and agency are where current systems break down.</p>
                 </td>
               </tr>
@@ -146,7 +181,7 @@
               <tr>
                 <td class="thumb">
                   <img src="images/exact.webp" width="400" height="211" loading="lazy"
-                    alt="ExAct benchmark: expert commentary multiple-choice questions over sports, bike repair, and music videos">
+                    alt="ExAct benchmark: expert commentary multiple-choice questions over videos of skilled human activities">
                 </td>
                 <td class="paper">
                   <a href="https://arxiv.org/abs/2506.06277">
@@ -165,8 +200,8 @@
                   /
                   <a href="https://huggingface.co/datasets/Alexhimself/ExAct" target="_blank" rel="noopener">Data</a>
                   <p>We introduce ExAct, a video-language benchmark for expert-level analysis of skilled human
-                    actions. It contains over 3,500 expert-curated video QA pairs across domains like sports, cooking,
-                    and music. Our benchmark reveals a significant performance gap between state-of-the-art VLMs and
+                    actions. It contains over 3,500 expert-curated video QA pairs across domains like cooking, music,
+                    and dance. Our benchmark reveals a significant performance gap between state-of-the-art VLMs and
                     human experts, highlighting the need for models with a more nuanced understanding of complex human
                     skills.</p>
                 </td>
